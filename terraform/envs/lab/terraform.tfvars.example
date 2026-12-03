@@ -1,0 +1,7 @@
+# Copy this file to terraform.tfvars and adjust the values.
+# terraform.tfvars is ignored by git.
+
+aws_region           = "eu-central-1"
+azs                  = ["eu-central-1a", "eu-central-1b"]
+vpc_cidr             = "10.20.0.0/16"
+private_subnet_cidrs = ["10.20.1.0/24", "10.20.2.0/24"]
