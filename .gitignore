@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variable files can hold real values. Only the example is committed.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# Secrets and local files
+.env
+*.pem
+*.key
+.DS_Store
